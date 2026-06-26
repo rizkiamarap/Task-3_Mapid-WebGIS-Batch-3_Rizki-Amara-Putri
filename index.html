@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WebGIS Ketahanan Pangan</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#eef5ef;
+}
+
+nav{
+background:#2e7d32;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+padding:8px 15px;
+border-radius:20px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+background:white;
+color:#2e7d32;
+}
+
+header{
+background:linear-gradient(135deg,#2e7d32,#66bb6a);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+header p{
+width:75%;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#2e7d32;
+font-weight:bold;
+}
+
+section{
+width:85%;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.15);
+margin-bottom:30px;
+}
+
+.card h2{
+color:#2e7d32;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.8;
+text-align:justify;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th{
+background:#2e7d32;
+color:white;
+padding:15px;
+}
+
+table td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+img{
+width:100%;
+border-radius:10px;
+margin-top:20px;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+AgriGIS
+</div>
+
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="map.html">Map</a></li>
+    <li><a href="about.html">About</a></li>
+</ul>
+
+</nav>
+
+<header>
+
+<h1>WebGIS Ketahanan Pangan</h1>
+
+<p>
+
+Monitoring Sawah Produktif, Alih Fungsi Lahan, dan Risiko Kekeringan berbasis WebGIS. Website ini dikembangkan untuk membantu pemerintah, peneliti, maupun masyarakat dalam memantau kondisi pertanian melalui visualisasi data spasial sehingga proses pengambilan keputusan dapat dilakukan secara lebih cepat, tepat, dan berbasis informasi geospasial.
+
+</p>
+
+<button>Lihat Peta</button>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>Tentang Project</h2>
+
+<p>
+
+WebGIS Ketahanan Pangan merupakan sistem informasi geografis berbasis web yang bertujuan untuk memantau kondisi lahan pertanian secara interaktif. Informasi yang disajikan meliputi persebaran sawah produktif, area yang mengalami alih fungsi lahan, kondisi vegetasi berdasarkan nilai NDVI, tingkat risiko kekeringan, serta informasi pendukung lainnya. Seluruh data nantinya ditampilkan dalam bentuk peta interaktif menggunakan Leaflet dan GeoJSON sehingga pengguna dapat melakukan eksplorasi data spasial dengan mudah.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Tujuan Website</h2>
+
+<table>
+
+<tr>
+
+<th>No</th>
+
+<th>Fitur</th>
+
+<th>Keterangan</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Sawah Produktif</td>
+
+<td>Menampilkan persebaran sawah aktif.</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Alih Fungsi Lahan</td>
+
+<td>Monitoring perubahan penggunaan lahan.</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>NDVI</td>
+
+<td>Visualisasi kondisi vegetasi.</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>Risiko Kekeringan</td>
+
+<td>Menampilkan tingkat kerawanan kekeringan.</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>Dashboard</td>
+
+<td>Statistik luas sawah dan produksi.</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Ilustrasi Ketahanan Pangan</h2>
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200" alt="Sawah">
+
+</div>
+
+</section>
+
+<footer>
+
+Copyright © 2026 | Rizki Amara Putri | WebGIS Ketahanan Pangan
+
+</footer>
+
+</body>
+
+</html>
